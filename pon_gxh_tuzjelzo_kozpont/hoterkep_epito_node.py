@@ -49,7 +49,7 @@ class HoterkepEpitoNode(Node):
         gy = int((self.robot_y - self.origin_y) / self.resolution)
 
         # Hőmérséklet (20..100 °C) skálázása OccupancyGrid értékre (0..100)
-        val = int(max(0, min(100, (self.latest_temp - 20.0) * (100.0 / 80.0))))
+        val = int(max(0, min(100, (self.latest_temp - 20.0) * (100.0 / 180.0))))
 
         # 3x3-as ecsettel festünk a robot körül, hogy jól látszódjon RViz2-ben
         for dx in range(-1, 2):

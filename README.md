@@ -21,3 +21,4 @@ ROS 2 alapú mobilrobot-szimuláció, amely egy 10x10 méteres, válaszfalakkal 
 Billentyűzetes irányításhoz külön terminálban:
 
     ros2 run teleop_twist_keyboard teleop_twist_keyboard
+* **AI-támogatás:** A fejlesztés, hibakeresés és dokumentáció összeállítása során AI-asszisztens (Google Gemini Neon modellje) támogatást vettem igénybe.
